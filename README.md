@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Superseded Prototype (March 2026):** `mm-bracket-flow` has been superseded by the zero-leakage SportsDataverse engine in [`BenHirschy33/love-data-week-2027`](https://github.com/BenHirschy33/love-data-week-2027) (and the upcoming `hoops-engine`).
+>
+> This repository is preserved as a historical reference prior to archival.
+
 # MM-Bracket-Flow 2026: The "Perfect Bracket" Marathon
 
 **MM-Bracket-Flow** is a high-performance March Madness simulation engine. V5 marks the transition to an **Extreme Value Theory (EVT)** driven optimization architecture, designed to find the rare global maxima required for perfect bracket discovery.
